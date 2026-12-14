@@ -1,0 +1,16 @@
+{
+  "name": "fbx2json",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline FBX animation inspector and converter to the UniversalAnimation JSON format",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:dev": "node build.mjs --dev",
+    "test": "python3 test/run_tests.py"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "0.187.0"
+  }
+}
